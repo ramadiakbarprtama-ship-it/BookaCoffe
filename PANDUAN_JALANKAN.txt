@@ -9,7 +9,7 @@ CARA MENJALANKAN:
    - Cari baris `;extension=intl` lalu hapus tanda `;` menjadi `extension=intl`.
    - (Atau jalankan lewat terminal dengan `-d extension=intl` tanpa mengubah php.ini).
 2. Buka terminal di folder `BookaCoffe-CI4`, lalu jalankan:
-   php -d extension=intl spark serve
+   php -d extension=intl spark serve 
 3. Buka browser dan akses:
    http://localhost:8080
 
