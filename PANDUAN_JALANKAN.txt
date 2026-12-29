@@ -1,0 +1,22 @@
+BOOKACOFFE WEB - VERSI FRAMEWORK CODEIGNITER 4 (TANPA DATABASE)
+
+Tema: biru tua, biru terang, putih, abu-abu muda.
+Penyimpanan data: file JSON otomatis di `writable/data/bookacoffe.json` + Session PHP
+(Tidak perlu MySQL, tidak perlu phpMyAdmin, tidak perlu migrasi database).
+
+CARA MENJALANKAN:
+1. Pastikan ekstensi PHP `intl` aktif di `C:\xampp\php\php.ini`:
+   - Cari baris `;extension=intl` lalu hapus tanda `;` menjadi `extension=intl`.
+   - (Atau jalankan lewat terminal dengan `-d extension=intl` tanpa mengubah php.ini).
+2. Buka terminal di folder `BookaCoffe-CI4`, lalu jalankan:
+   php -d extension=intl spark serve
+3. Buka browser dan akses:
+   http://localhost:8080
+
+AKUN DEMO:
+- Admin : username `admin` / password `admin123`
+- Kasir : username `kasir` / password `kasir123`
+- Owner : username `owner` / password `owner123`
+
+RESET DATA DEMO:
+Hapus file `writable/data/bookacoffe.json`, lalu muat ulang halaman — data awal (3 akun, 2 kategori, 15 menu) akan dibuat ulang secara otomatis.

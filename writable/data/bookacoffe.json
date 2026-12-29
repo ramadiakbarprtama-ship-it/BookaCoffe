@@ -1,0 +1,188 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Administrator",
+            "username": "admin",
+            "password": "$2y$10$lXW.U6SG2MRT8RL3DaNaP.Y8Vbt6Nz03\/egcnyLfEaq.nAhDs4wOi",
+            "role": "admin",
+            "is_active": 1,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 2,
+            "name": "Kasir BookaCoffe",
+            "username": "kasir",
+            "password": "$2y$10$goGLTSTAb3S6TSIJ57Wd3.dcmYFIi22Sr3dg0adnbTGtcNoW6rzy.",
+            "role": "kasir",
+            "is_active": 1,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 3,
+            "name": "Owner BookaCoffe",
+            "username": "owner",
+            "password": "$2y$10$VsJZHDrLWB.3.uWib\/5MgOzpmWLUEHdgnEEwkue7UOJLRKRNmSdU6",
+            "role": "owner",
+            "is_active": 1,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "name": "Coffee",
+            "description": "Minuman berbahan dasar kopi",
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 2,
+            "name": "Non-Coffee",
+            "description": "Minuman tanpa bahan dasar kopi",
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        }
+    ],
+    "menus": [
+        {
+            "id": 1,
+            "category_id": 1,
+            "name": "Coffee Latte",
+            "price": 15000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 2,
+            "category_id": 1,
+            "name": "Aren Latte",
+            "price": 15000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 3,
+            "category_id": 1,
+            "name": "Butterscotch Latte",
+            "price": 15000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 4,
+            "category_id": 1,
+            "name": "Vanila Latte",
+            "price": 15000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 5,
+            "category_id": 1,
+            "name": "Dalgona Latte",
+            "price": 15000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 6,
+            "category_id": 1,
+            "name": "Americano",
+            "price": 5000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 7,
+            "category_id": 1,
+            "name": "Romano",
+            "price": 10000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 8,
+            "category_id": 2,
+            "name": "Matcha Latte",
+            "price": 16000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 9,
+            "category_id": 2,
+            "name": "Cloud Matcha Latte",
+            "price": 18000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 10,
+            "category_id": 2,
+            "name": "Blue Sky Matcha",
+            "price": 16000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 11,
+            "category_id": 2,
+            "name": "Cloud Sky Latte",
+            "price": 18000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 12,
+            "category_id": 2,
+            "name": "Choco Latte",
+            "price": 15000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 13,
+            "category_id": 2,
+            "name": "Milo Latte",
+            "price": 15000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 14,
+            "category_id": 2,
+            "name": "Thai Tea",
+            "price": 10000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        },
+        {
+            "id": 15,
+            "category_id": 2,
+            "name": "Green Tea",
+            "price": 11000,
+            "stock": null,
+            "created_at": "2026-12-27 22:52:32",
+            "updated_at": "2026-12-27 22:52:32"
+        }
+    ],
+    "transactions": []
+}
